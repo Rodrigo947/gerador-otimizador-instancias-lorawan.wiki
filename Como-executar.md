@@ -67,3 +67,38 @@ $ python manage.py migrate
 $ python manage.py runserver (ambiente de desenvolvimento)
 $ gunicorn core.wsgi (ambiente de produção LINUX)
 ```
+
+## Frontend
+
+### Requisitos
+
+- Node v18
+
+### Passo a passo
+
+1. Instale o pnpm e baixe as dependências necessárias comando abaixo na raiz da pasta do frontend:
+
+```bash
+$ npm install -g pnpm
+$ pnpm install
+```
+
+2. Crie uma conta no Mapbox (https://account.mapbox.com/) e gere um TOKEN
+
+3. Crie um arquivo .env na raiz da pasta do frontend e preencha as seguintes variáveis de ambiente:
+
+```
+MAPBOX_TOKEN= TOKEN gerado na plataforma do Mapbox
+BASE_URL= FQDN do frontend
+```
+
+5. Execute o comando referente ao ambiente que deseja criar:
+
+```bash
+$ pnpm dev (Ambiente de desenvolvimento)
+$ pnpm build (Ambiente de produção)
+```
+
+Obs.: No ambiente do produção será gerado uma pasta chamada .output. Essa pasta deve ser servida por um servidor HTTP da sua escolha (APACHE, NGINX e afins)
+
+
