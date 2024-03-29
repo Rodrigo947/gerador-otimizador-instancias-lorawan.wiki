@@ -1,0 +1,1 @@
+Esse projeto adere à licença MIT. Consulte o <a href="https://github.com/Rodrigo947/gerador-otimizador-instancias-lorawan/blob/master/LICENSE">LICENSE</a> para mais informações.
