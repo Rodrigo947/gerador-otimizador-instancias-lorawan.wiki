@@ -1,0 +1,4 @@
+- Frontend: Vue.js (https://vuejs.org/)
+- Backend (API): Django (https://www.djangoproject.com/)
+- Visualização de mapa: MapBox (https://www.mapbox.com/)
+- Banco de dados: PosgreSQL + PostGIS (https://postgis.net/)
