@@ -1,3 +1,7 @@
+## Requisitos gerais
+- Sistema operacional Ubuntu 22 
+- Docker 25
+
 ## Backend
 
 ### Requisitos
